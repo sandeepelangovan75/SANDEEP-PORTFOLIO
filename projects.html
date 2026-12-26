@@ -1,2 +1,221 @@
-<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#100b0b"><title>Projects | The World of Sandeep</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css"></head><body data-page="projects"><div class="transition-layer"><div class="transition-door"></div><span class="transition-label">Entering the palace</span></div><header class="site-header"><a class="brand" href="index.html"><span class="brand-mark">S</span><span><b>SANDEEP</b><small>THE WORLD OF SANDEEP</small></span></a><button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button><nav class="main-nav"><a href="index.html" data-link="home">Home</a><a href="about.html" data-link="about">About</a><a href="projects.html" data-link="projects">Projects</a><a href="experience.html" data-link="experience">Experience</a><a href="contact.html" data-link="contact">Contact</a></nav></header>
-<main class="scene scene-projects"><div class="scene-shade"></div><div class="scene-content"><p class="eyebrow">IDEAS MADE REAL</p><h1>My <em>Projects</em></h1><p class="lead">Each book on this shelf represents an idea brought to life.</p><div class="book-grid"><a class="project-book" href="#" data-project="DASASURYA"><span>01</span><b>DASASURYA</b><small>AI Adaptive Learning</small></a><a class="project-book" href="#" data-project="RAVANA 10"><span>02</span><b>RAVANA 10</b><small>Multi-perspective AI learning</small></a><a class="project-book" href="#" data-project="HelioDrakon"><span>03</span><b>HELIODRAKON</b><small>Maths to Programming</small></a><a class="project-book" href="#" data-project="LANDLENS AI"><span>04</span><b>LANDLENS AI</b><small>Land record intelligence</small></a></div><p class="muted-copy">Select a book to reveal its project summary. Add your real GitHub and demo links when ready.</p></div></main><footer class="site-footer"><span>BUILD • LEARN • GROW</span><span>© <span data-year></span> SANDEEP</span></footer><dialog class="project-dialog"><button class="dialog-close" aria-label="Close">×</button><p class="eyebrow">FROM THE PROJECT LIBRARY</p><h2 class="dialog-title"></h2><p class="dialog-copy"></p></dialog><script src="js/main.js"></script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My Projects | Sandeep Elangovan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--black:#080808;--gold:#D4AF37;--gold-soft:#f0d68a;--burgundy:#650D1B;--ivory:#F5EBD5;--brown:#24150F;--line:rgba(212,175,55,.45)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'EB Garamond',Georgia,serif;font-size:18px;line-height:1.5;color:var(--ivory);min-height:100vh;display:flex;flex-direction:column;
+background:radial-gradient(ellipse at 50% -10%,rgba(212,175,55,.2),transparent 55%),radial-gradient(ellipse at 100% 100%,rgba(101,13,27,.5),transparent 50%),radial-gradient(ellipse at 0% 100%,rgba(101,13,27,.35),transparent 45%),var(--black);background-attachment:fixed}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.ico svg,.nav svg{stroke:var(--gold);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+/* header */
+.site-header{position:sticky;top:0;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 28px;background:linear-gradient(180deg,#050505,rgba(10,6,5,.94));border-bottom:1px solid var(--line);box-shadow:0 6px 30px rgba(0,0,0,.6);backdrop-filter:blur(6px)}
+.brand{display:flex;align-items:center;gap:12px}
+.mono{position:relative;width:46px;height:46px;display:grid;place-items:end center;font:700 32px/1 'Playfair Display',serif;color:var(--gold)}
+.mono svg{position:absolute;top:-6px;left:50%;transform:translateX(-50%);width:24px;fill:var(--gold)}
+.brand b{display:block;font:600 1.4rem/1.1 'Cinzel',serif;letter-spacing:.06em;color:var(--gold-soft)}
+.brand small{font-size:.78rem;opacity:.85}
+.nav{display:flex;gap:6px}
+.nav a{display:flex;align-items:center;gap:8px;padding:9px 16px;border-radius:12px;border:1px solid transparent;white-space:nowrap;transition:.25s}
+.nav svg{width:18px;height:18px}
+.nav a:hover{border-color:var(--line);background:rgba(212,175,55,.09)}
+.nav a.active{background:linear-gradient(180deg,#9c1226,#560a15);border-color:#e0364d;box-shadow:0 0 18px rgba(220,40,60,.55)}
+.badge{border:1px solid var(--gold);border-radius:20px;padding:5px 16px;font-size:.85rem;color:var(--gold-soft);white-space:nowrap}
+/* footer */
+.site-footer{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 28px;background:linear-gradient(0deg,#050505,#120a07);border-top:1px solid var(--line);font-size:.9rem}
+.site-footer .motto{font-family:'Playfair Display',serif;font-style:italic;color:var(--gold-soft)}
+.soc{display:flex;gap:10px}
+.soc a{width:34px;height:34px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font:700 .72rem 'Cinzel';color:var(--gold);transition:.25s}
+.soc a:hover{background:var(--gold);color:#080808}
+.soc a.off{opacity:.45}
+/* shared blocks */
+.wrap{width:min(1120px,100%);margin:0 auto;padding:34px 20px 52px}
+.page-title{text-align:center;margin-bottom:30px}
+.crown svg{width:54px;fill:var(--gold);filter:drop-shadow(0 0 12px rgba(212,175,55,.7))}
+.page-title h1{font:700 clamp(2.2rem,6vw,3.6rem)/1.15 'Cinzel',serif;color:var(--gold);text-shadow:0 0 26px rgba(212,175,55,.4),0 3px 10px #000}
+.sub{font:italic 1.3rem 'Playfair Display',serif;color:var(--ivory)}
+.orn{display:flex;align-items:center;justify-content:center;gap:12px;margin:6px auto 10px;width:min(320px,70%)}
+.orn i{flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold))}
+.orn i:last-child{background:linear-gradient(270deg,transparent,var(--gold))}
+.orn em{color:var(--gold);font-style:normal;font-size:.8rem}
+.card{position:relative;background:linear-gradient(160deg,rgba(46,25,16,.94),rgba(14,8,6,.94));border:1px solid var(--line);border-radius:18px;padding:24px;box-shadow:0 10px 30px rgba(0,0,0,.55),0 0 22px rgba(212,175,55,.12),inset 0 0 0 1px rgba(0,0,0,.6);transition:transform .3s,box-shadow .3s,border-color .3s}
+.card::before,.card::after{content:"";position:absolute;width:16px;height:16px;border:2px solid var(--gold);opacity:.85;pointer-events:none}
+.card::before{top:8px;left:8px;border-right:0;border-bottom:0;border-top-left-radius:8px}
+.card::after{bottom:8px;right:8px;border-left:0;border-top:0;border-bottom-right-radius:8px}
+.card.lift:hover{transform:translateY(-5px);border-color:var(--gold);box-shadow:0 16px 36px rgba(0,0,0,.6),0 0 30px rgba(212,175,55,.3),inset 0 0 0 1px rgba(0,0,0,.6)}
+.card h2,.card h3{font-family:'Cinzel',serif;color:var(--gold);font-weight:600;letter-spacing:.03em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:12px 26px;border-radius:14px;border:1px solid var(--gold);font:600 .98rem 'Cinzel',serif;letter-spacing:.04em;cursor:pointer;background:rgba(8,8,8,.65);color:var(--ivory);transition:.25s}
+.btn:hover{box-shadow:0 0 20px rgba(212,175,55,.5);transform:translateY(-2px)}
+.btn.red{background:linear-gradient(180deg,#a3142a,#5a0a16);border-color:#e0364d;box-shadow:0 0 20px rgba(200,30,50,.4)}
+.chip{display:inline-block;padding:4px 14px;margin:3px 4px 3px 0;border:1px solid var(--line);border-radius:20px;background:rgba(212,175,55,.08);font-size:.95rem}
+.todo{opacity:.55;font-style:italic}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,30px);opacity:0;background:#1a0d09;border:1px solid var(--gold);color:var(--ivory);padding:12px 22px;border-radius:12px;z-index:99;transition:.35s;pointer-events:none;max-width:90vw;text-align:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.reveal{opacity:0;transform:translateY(20px);animation:rise .8s cubic-bezier(.2,.7,.2,1) forwards;animation-delay:calc(var(--i,0)*90ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+@media(max-width:900px){
+ .site-header{flex-wrap:wrap;padding:10px 14px}
+ .nav{order:3;width:100%;overflow-x:auto;padding-bottom:4px}
+ .badge{display:none}
+ .site-footer{justify-content:center;text-align:center;padding:14px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* ===== PAGE STYLES ===== */
+
+.quote{margin-top:6px;font:italic 1.15rem 'Playfair Display',serif;color:var(--gold-soft)}
+.spines{display:flex;gap:10px;justify-content:center;align-items:flex-end;margin:0 0 26px;overflow-x:auto;padding:14px 8px 4px}
+.spine{flex:0 0 auto;width:46px;height:150px;border-radius:6px 6px 3px 3px;border:1px solid var(--gold);cursor:pointer;writing-mode:vertical-rl;font:600 .85rem 'Cinzel',serif;letter-spacing:.08em;color:var(--gold-soft);
+ background:linear-gradient(var(--gold),var(--gold)) 0 16px/100% 2px no-repeat,linear-gradient(var(--gold),var(--gold)) 0 calc(100% - 16px)/100% 2px no-repeat,var(--c);box-shadow:inset 0 0 0 3px rgba(0,0,0,.25),0 6px 14px rgba(0,0,0,.5);transition:.3s}
+.spine:hover{transform:translateY(-6px)}
+.spine.active{transform:translateY(-14px);box-shadow:0 0 24px rgba(212,175,55,.65),0 8px 14px rgba(0,0,0,.5)}
+.bookwrap{perspective:2200px;display:flex;justify-content:center}
+.book{position:relative;width:min(1000px,100%);padding:14px;border-radius:14px;background:linear-gradient(145deg,#7a1124,#3a0710);border:2px solid var(--gold);box-shadow:0 30px 60px rgba(0,0,0,.7),0 0 40px rgba(212,175,55,.18)}
+.pages{display:grid;grid-template-columns:1fr 1fr;min-height:520px;position:relative;border-radius:8px;background:#e6d2a0}
+.pages::after{content:"";position:absolute;left:50%;top:0;bottom:0;width:70px;transform:translateX(-50%);background:linear-gradient(90deg,transparent,rgba(70,35,10,.38),transparent);pointer-events:none;z-index:2}
+.page{position:relative;padding:34px 38px 46px;color:#3a2412;backface-visibility:hidden}
+.page.left{background:linear-gradient(90deg,#f3e5bc,#ead7a4);border-radius:8px 0 0 8px;transform-origin:right center}
+.page.right{background:linear-gradient(270deg,#f3e5bc,#ead7a4);border-radius:0 8px 8px 0;transform-origin:left center}
+.page.left.fold-out{transform:perspective(1600px) rotateY(88deg);transition:transform .38s ease-in}
+.page.right.fold-out{transform:perspective(1600px) rotateY(-88deg);transition:transform .38s ease-in}
+.page.left.fold-in{animation:inL .4s ease-out}
+.page.right.fold-in{animation:inR .4s ease-out}
+@keyframes inL{from{transform:perspective(1600px) rotateY(88deg)}to{transform:perspective(1600px) rotateY(0)}}
+@keyframes inR{from{transform:perspective(1600px) rotateY(-88deg)}to{transform:perspective(1600px) rotateY(0)}}
+.emb{width:78px;height:78px;border-radius:50%;border:3px double var(--burgundy);display:grid;place-items:center;font:700 2.2rem 'Cinzel',serif;color:var(--burgundy);margin-bottom:12px;background:rgba(101,13,27,.06)}
+.page h2{font:700 1.9rem/1.15 'Cinzel',serif;color:var(--burgundy)}
+.page .ptag{font:italic 1.2rem 'Playfair Display',serif;margin:6px 0 16px}
+.page h4{font:600 .85rem 'Cinzel',serif;letter-spacing:.14em;color:var(--burgundy);margin:14px 0 6px;text-transform:uppercase}
+.page p{font-size:1.08rem}
+.page .chip{border-color:var(--burgundy);background:rgba(101,13,27,.08);color:#3a2412}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:8px}
+.shot{aspect-ratio:4/3;border:2px dashed rgba(101,13,27,.5);border-radius:8px;display:grid;place-items:center;text-align:center;font-size:.9rem;font-style:italic;color:rgba(58,36,18,.7);overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.links .btn{padding:9px 18px;font-size:.85rem;background:linear-gradient(180deg,#7a1124,#4a0813);color:var(--ivory)}
+.links .btn.off{opacity:.5;pointer-events:none;border-style:dashed}
+.pn{position:absolute;bottom:14px;left:0;right:0;text-align:center;font:.9rem 'Cinzel',serif;color:rgba(58,36,18,.7)}
+.cover{position:absolute;inset:0;z-index:5;border-radius:14px;transform-origin:left center;backface-visibility:hidden;display:grid;place-items:center;text-align:center;padding:20px;
+ background:radial-gradient(circle at 50% 40%,#92152b,#4a0813 70%);border:2px solid var(--gold);transition:transform 1.2s cubic-bezier(.6,.05,.2,1),visibility 0s 1.2s}
+.cover::before{content:"";position:absolute;inset:14px;border:2px solid var(--gold);border-radius:8px;opacity:.7}
+.cover .crown svg{width:70px}
+.cover h2{font:700 clamp(1.8rem,5vw,3rem) 'Cinzel',serif;color:var(--gold);margin:10px 0 6px;text-shadow:0 0 20px rgba(212,175,55,.4)}
+.cover .sub{margin-bottom:22px}
+.book.open .cover{transform:perspective(2200px) rotateY(-175deg);visibility:hidden;pointer-events:none}
+.book:not(.open) .pages{visibility:hidden}
+.controls{display:flex;justify-content:center;align-items:center;gap:22px;margin-top:22px;font-family:'Cinzel',serif}
+.controls .btn[disabled]{opacity:.35;pointer-events:none}
+@media(max-width:780px){
+ .pages{grid-template-columns:1fr;min-height:0}.pages::after{display:none}
+ .page{padding:26px 22px 44px}.page.left{border-radius:8px 8px 0 0}.page.right{border-radius:0 0 8px 8px}
+ .book{min-height:480px}
+}
+
+</style>
+</head>
+<body data-page="projects">
+<div id="hdr"></div>
+<div class="page-title reveal"><div class="crown"><svg viewBox="0 0 24 24"><path d="M3 18h18l1-10-5 4-5-8-5 8-5-4z"/><rect x="3" y="19.5" width="18" height="2" rx="1"/></svg></div><h1>My Projects</h1><div class="orn"><i></i><em>◆</em><i></i></div><p class="sub">Turning Ideas into Impact</p><p class="quote">“Innovate • Build • Inspire”</p></div>
+<main class="wrap" style="padding-top:0">
+ <div class="spines reveal" id="spines" role="tablist" aria-label="Choose a project"></div>
+ <div class="bookwrap reveal">
+  <div class="book" id="book">
+   <div class="pages" aria-live="polite"><section class="page left" id="pl"></section><section class="page right" id="pr"></section></div>
+   <div class="cover" id="cover">
+    <div><div class="crown"><svg viewBox="0 0 24 24"><path d="M3 18h18l1-10-5 4-5-8-5 8-5-4z"/><rect x="3" y="19.5" width="18" height="2" rx="1"/></svg></div><h2>My Projects Library</h2><p class="sub">Every book is a project I built</p><button class="btn red" id="openBtn">Open the Book</button></div>
+   </div>
+  </div>
+ </div>
+ <div class="controls reveal"><button class="btn" id="prev">‹ Previous</button><span id="count"></span><button class="btn" id="next">Next ›</button></div>
+</main>
+<div id="ftr"></div>
+<script>
+/* ===== EDIT HERE (same block exists in every page file) ===== */
+const SOCIAL={github:"",linkedin:"",youtube:"",instagram:"",x:""};   // paste your profile URLs
+const EMAIL="sandeepelangovan75@gmail.com";
+/* ============================================================ */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const ICON={
+ home:'<svg viewBox="0 0 24 24"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>',
+ about:'<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>',
+ projects:'<svg viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5"/><path d="M16 7l5 5-5 5"/><path d="M14 4l-4 16"/></svg>',
+ experience:'<svg viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4v2a3 3 0 0 0 3 3"/><path d="M17 6h3v2a3 3 0 0 1-3 3"/><path d="M12 14v4"/><path d="M8 21h8"/></svg>',
+ contact:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',
+ phone:'<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>',
+ pin:'<svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>'
+};
+const CROWN='<svg viewBox="0 0 24 24"><path d="M3 18h18l1-10-5 4-5-8-5 8-5-4z"/><rect x="3" y="19.5" width="18" height="2" rx="1"/></svg>';
+const PAGES=[["index.html","Home","home"],["about.html","About","about"],["projects.html","Projects","projects"],["experience.html","Experience","experience"],["contact.html","Contact","contact"]];
+const SOC_LABEL={github:"GH",linkedin:"in",youtube:"YT",instagram:"IG",x:"X"};
+const cur=document.body.dataset.page;
+$('#hdr').outerHTML=`<header class="site-header"><a class="brand" href="index.html" aria-label="Home"><span class="mono">${CROWN}S</span><span><b>SANDEEP</b><small>Developer • Dreamer • Innovator</small></span></a>
+<nav class="nav" aria-label="Main">${PAGES.map(p=>`<a href="${p[0]}" class="${p[2]===cur?'active':''}" ${p[2]===cur?'aria-current="page"':''}>${ICON[p[2]]}${p[1]}</a>`).join("")}</nav><span class="badge">Portfolio v1.0</span></header>`;
+$('#ftr').outerHTML=`<footer class="site-footer"><span>© 2026 Sandeep Elangovan. All rights reserved.</span><span class="motto">◆ Build • Learn • Grow ◆</span>
+<span class="soc">${Object.keys(SOCIAL).map(k=>SOCIAL[k]?`<a href="${esc(SOCIAL[k])}" target="_blank" rel="noopener" aria-label="${k}">${SOC_LABEL[k]}</a>`:`<a href="#" class="off" data-off="${k}" aria-label="${k} (link not added)">${SOC_LABEL[k]}</a>`).join("")}</span></footer>`;
+function toast(m){let t=$('.toast');if(!t){t=document.createElement('div');t.className='toast';t.setAttribute('role','status');document.body.appendChild(t)}t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),2800)}
+$$('[data-off]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();toast(a.dataset.off+" link not added yet (edit SOCIAL in the script)")}));
+$$('[data-i]').forEach(e=>e.innerHTML=ICON[e.dataset.i]||'');
+$$('.reveal').forEach((e,i)=>e.style.setProperty('--i',i));
+const reduceMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ===== PAGE SCRIPT ===== */
+
+/* ===== EDIT YOUR PROJECTS HERE =====
+   github / demo : paste links (empty = button shows "coming soon")
+   shots         : list of image paths, e.g. ["img/dasasurya1.png"]  */
+const PROJECTS=[
+ {title:"DasaSurya",tag:"AI Adaptive Learning System",color:"#6e0f1f",desc:"An AI adaptive learning system built with a Supabase database and authentication. Add more details here.",tech:["Supabase","Auth","Database"],github:"",demo:"",shots:[]},
+ {title:"Ravana 10",tag:"Multi-Perspective Platform",color:"#14305e",desc:"",tech:[],github:"",demo:"",shots:[]},
+ {title:"HelioDrakon",tag:"Maths to Programming",color:"#3b2410",desc:"An AI learning platform concept that links maths, programming and AI. Add more details here.",tech:[],github:"",demo:"",shots:[]},
+ {title:"LandLens AI",tag:"Land Record Validation",color:"#1d4a2c",desc:"",tech:[],github:"",demo:"",shots:[]},
+ {title:"VerifyX Sentinel",tag:"Fake Identity Detection",color:"#3a1d5c",desc:"An AI document and identity fake-screening system (Smart India Hackathon, problem statement SIH26188). Add more details here.",tech:[],github:"",demo:"",shots:[]},
+ {soon:true,title:"More Projects",tag:"Coming Soon…",color:"#4a1636"}
+];
+let at=0,busy=false,opened=false;
+const pl=$('#pl'),pr=$('#pr'),book=$('#book');
+$('#spines').innerHTML=PROJECTS.map((p,i)=>`<button class="spine" role="tab" style="--c:${p.color}" data-i="${i}" aria-label="${esc(p.title)}">${esc(p.title)}</button>`).join("");
+const TODO='<span class="todo">Add your description here.</span>';
+function left(p,i){
+ const shots=p.soon?'':`<h4>Screenshots</h4><div class="shots">${p.shots&&p.shots.length?p.shots.map(s=>`<div class="shot"><img src="${esc(s)}" alt="${esc(p.title)} screenshot"></div>`).join(""):'<div class="shot">Screenshot<br>coming soon</div>'}</div>`;
+ return `<div class="emb">${p.soon?"+":esc(p.title[0])}</div><h2>${esc(p.title)}</h2><p class="ptag">${esc(p.tag)}</p>${shots}<span class="pn">— ${2*i+1} —</span>`;
+}
+function right(p,i){
+ if(p.soon)return `<h4>What's next</h4><p>New projects are on the way. Stay tuned.</p><span class="pn">— ${2*i+2} —</span>`;
+ const link=(u,t)=>u?`<a class="btn" href="${esc(u)}" target="_blank" rel="noopener">${t}</a>`:`<span class="btn off">${t} · soon</span>`;
+ return `<h4>Description</h4><p>${p.desc?esc(p.desc):TODO}</p><h4>Technologies Used</h4><div>${p.tech.length?p.tech.map(t=>`<span class="chip">${esc(t)}</span>`).join(""):'<span class="todo">Add technologies.</span>'}</div><div class="links">${link(p.github,"GitHub")}${link(p.demo,"Live Demo")}</div><span class="pn">— ${2*i+2} —</span>`;
+}
+function render(){
+ const p=PROJECTS[at];pl.innerHTML=left(p,at);pr.innerHTML=right(p,at);
+ $$('.spine').forEach((s,i)=>{s.classList.toggle('active',i===at);s.setAttribute('aria-selected',i===at)});
+ $('#count').textContent=`${at+1} / ${PROJECTS.length}`;
+ $('#prev').disabled=at===0;$('#next').disabled=at===PROJECTS.length-1;
+}
+function openBook(){if(opened)return;opened=true;book.classList.add('open');render()}
+function go(i){
+ if(i<0||i>=PROJECTS.length||busy)return;
+ if(!opened){at=i;openBook();return}
+ if(i===at)return;
+ if(reduceMotion){at=i;render();return}
+ busy=true;const fwd=i>at,out=fwd?pr:pl,inn=fwd?pl:pr;
+ out.classList.add('fold-out');
+ setTimeout(()=>{at=i;render();out.classList.remove('fold-out');inn.classList.add('fold-in');setTimeout(()=>{inn.classList.remove('fold-in');busy=false},400)},380);
+}
+$('#cover').addEventListener('click',openBook);
+$('#spines').onclick=e=>{const b=e.target.closest('.spine');if(b)go(+b.dataset.i)};
+$('#prev').onclick=()=>go(at-1);$('#next').onclick=()=>go(at+1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(at+1);if(e.key==='ArrowLeft')go(at-1)});
+$('#prev').disabled=true;$('#count').textContent='';
+
+</script>
+</body>
+</html>
